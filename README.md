@@ -120,9 +120,26 @@ EX- SWD at SA Tech and Consultancy | Ex-Intern at Stamasoft Technology | Indepen
 
 <div align="center">
   <!-- <img src="https://github-readme-stats.vercel.app/api?username=anik-paul-dev&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  /> -->
-  <img src="https://streak-stats.demolab.com?user=anik-paul-dev&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
+  <!-- <img src="https://streak-stats.demolab.com?user=anik-paul-dev&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  /> -->
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=anik-paul-dev&locale=en&hide_title=false&layout=compact&card_width=600&langs_count=16&theme=dracula&hide_border=false" height="200" alt="languages graph"  />
 </div>
+
+###
+
+<div data-importer="stats" align="center">
+  <img src="https://streak-stats.demolab.com?user=anik-paul-dev&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
+  <img src="https://raw.githubusercontent.com/anik-paul-dev/anik-paul-dev/trophy-output/trophy.svg?theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
+</div>
+
+###
+
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anik-paul-dev/anik-paul-dev/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anik-paul-dev/anik-paul-dev/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/anik-paul-dev/anik-paul-dev/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture>
+
+###
 
 <!---
 <img src="https://github-readme-stats.vercel.app/api/top-langs?username=anik-paul-dev&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
