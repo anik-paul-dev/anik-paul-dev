@@ -131,6 +131,8 @@ EX- SWD at SA Tech and Consultancy | Ex-Intern at Stamasoft Technology | Indepen
   <img src="https://raw.githubusercontent.com/anik-paul-dev/anik-paul-dev/trophy-output/trophy.svg?theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
 </div>
 
+The trophy workflow requires a `PROFILE_TOKEN` repository secret containing a personal access token with GitHub API read access.
+
 ###
 
 <picture data-importer="pacman">
