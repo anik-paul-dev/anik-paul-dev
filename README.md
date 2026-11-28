@@ -1,28 +1,23 @@
-<p align="center"><img src="https://github.com/anik-paul-dev/anik-paul-dev/blob/main/Anik_cover.png" alt="MasterHead" style="width:100%; height:auto;"> </p>
+<!-- <p align="center"><img src="https://github.com/anik-paul-dev/anik-paul-dev/blob/main/Anik_cover.png" alt="MasterHead" style="width:100%; height:auto;"> </p> -->
+<h1 align="center">Hi, I'm Anik Paul</h1>
+<h3 align="center">Software Engineer | Independent Researcher / Research Assistant | Tech Enthusiast.</h3>
+<h6 align="left">
+Full-Stack Software Developer currently working at Ukil Bari Limited, contributing to the development of scalable LegalTech web and mobile applications while taking on increasing technical ownership. 
+<!-- Previously worked as a Full-Stack Software Developer at SA TECH & CONSULTANCY and as a Freelance Developer since 2023, independently delivering 16+ client projects using Laravel and the MERN stack. With over 3+ years of web development experience and 1.5+ years in Android app development, I continue to expand my expertise in modern software engineering. Alongside my professional work, I have served as a Research Assistant, supporting postgraduate research through implementation, experimentation, and analysis for thesis and journal publications. I actively enhance my skills through hands-on product development and continuous learning via IBM and Coursera. -->
 
-<h1 align="center">Hi, I'm Anik😊</h1>
-<h3 align="center">Full-Stack Software Developer | Independent Researcher / Research Assistant | Tech Enthusiast.</h3>
-<h6 align="left">Full-Stack Software Developer currently working at Ukil Bari Limited, contributing to the development of scalable LegalTech web and mobile applications while taking on increasing technical ownership. Previously worked as a Full-Stack Software Developer at SA TECH & CONSULTANCY and as a Freelance Developer since 2023, independently delivering 16+ client projects using Laravel and the MERN stack. With over 3+ years of web development experience and 1.5+ years in Android app development, I continue to expand my expertise in modern software engineering. Alongside my professional work, I have served as a Research Assistant, supporting postgraduate research through implementation, experimentation, and analysis for thesis and journal publications. I actively enhance my skills through hands-on product development and continuous learning via IBM and Coursera.
-
-Ex-Intern at Stamasoft Technology | EX- SWD at SA Tech and Consultancy | Independent Researcher/ Research Assistant. </h6>
+EX- SWD at SA Tech and Consultancy | Ex-Intern at Stamasoft Technology | Independent Researcher/ Research Assistant. </h6>
 
 <!-- <p align="left"> <img src="https://komarev.com/ghpvc/?username=anik-paul-dev&label=Profile%20views&color=0e75b6&style=flat" alt="anik-paul-dev" /> </p>
 
 <img align="right" alt="Coding" height="300" width="400" src="https://github.com/anik-paul-dev/anik-paul-dev/blob/main/ani-git-cover2.gif"> -->
 
-- I’m currently working on **Enhancing App/Web development | Research Assistant(ML) skills.**
-
-- Looking to collaborate on **Web and mobile development projects.**
-
-- All of my projects are available at **https://github.com/anik-paul-dev/**
-
-- Ask me about ML Research, Web and mobile App development.**
-
-- How to reach me **anikpaul.dev24@gmail.com**
-
+- **All of my projects are available across my two personal GitHub accounts:**
+  - [**@anik-paul-dev**](https://github.com/anik-paul-dev/) — Home setup for personal builds, open-source contributions, and freelance client projects.
+  - [**@proff-dev25**](https://github.com/proff-dev25) — Office workspace for personal builds, open-source projects, custom plugins, and professional work.
+ 
+- Portfolio: **https://anik-async.vercel.app/**
+- How to reach me: **anikpaul.dev24@gmail.com** or **tanmoyanik22@gmail.com**
 - Visit My Personal Blog Website and explore to know about my experiences **https://mynotebook-mu.vercel.app**
-
-- Fun fact **love traveling, enjoy literature with a cup of tea, find inspiration from movies!**
 
 <h2 align="left">I code with</h2>
 
@@ -106,24 +101,25 @@ Ex-Intern at Stamasoft Technology | EX- SWD at SA Tech and Consultancy | Indepen
 
 ###
 
-<p align="left">Connect with Me</p>
+<p align="left"> </p>
+<!-- <p align="left">Connect with Me</p> -->
 
 ###
 
-<p align="left">
+<!-- <p align="left">
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="40" />
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="40" />
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/facebook/default.svg" width="40" />
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="40" />
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="40" />
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/stackoverflow/default.svg" width="40" />
-</p>
+</p> -->
 
 ###
 
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anik-paul-dev&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
+  <!-- <img src="https://github-readme-stats.vercel.app/api?username=anik-paul-dev&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  /> -->
   <img src="https://streak-stats.demolab.com?user=anik-paul-dev&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=anik-paul-dev&locale=en&hide_title=false&layout=compact&card_width=600&langs_count=16&theme=dracula&hide_border=false" height="200" alt="languages graph"  />
 </div>
@@ -138,7 +134,7 @@ Ex-Intern at Stamasoft Technology | EX- SWD at SA Tech and Consultancy | Indepen
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=anik-paul-dev&" alt="anik-paul-dev" /></p>
 --->
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=anik-paul-dev&theme=dracula" alt="anik-paul-dev" /></a> </p>
+<!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=anik-paul-dev&theme=dracula" alt="anik-paul-dev" /></a> </p> -->
 
 <!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=anik-paul-dev" alt="anik-paul-dev" /></a> </p> -->
 
