@@ -6,9 +6,9 @@
 
 Ex-Intern at Stamasoft Technology | EX- SWD at SA Tech and Consultancy | Independent Researcher/ Research Assistant. </h6>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=anik-paul-dev&label=Profile%20views&color=0e75b6&style=flat" alt="anik-paul-dev" /> </p>
+<!-- <p align="left"> <img src="https://komarev.com/ghpvc/?username=anik-paul-dev&label=Profile%20views&color=0e75b6&style=flat" alt="anik-paul-dev" /> </p>
 
-<img align="right" alt="Coding" height="300" width="400" src="https://github.com/anik-paul-dev/anik-paul-dev/blob/main/ani-git-cover2.gif">
+<img align="right" alt="Coding" height="300" width="400" src="https://github.com/anik-paul-dev/anik-paul-dev/blob/main/ani-git-cover2.gif"> -->
 
 - I’m currently working on **Enhancing App/Web development | Research Assistant(ML) skills.**
 
