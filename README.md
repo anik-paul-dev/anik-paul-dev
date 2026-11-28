@@ -2,7 +2,7 @@
 <h1 align="center">Hi, I'm Anik Paul</h1>
 <h3 align="center">Software Engineer | Independent Researcher / Research Assistant | Tech Enthusiast.</h3>
 <h6 align="left">
-Full-Stack Software Developer currently working at Ukil Bari Limited, contributing to the development of scalable LegalTech web and mobile applications while taking on increasing technical ownership. 
+As a Software Developer currently working at Ukil Bari Limited, contributing to the development of scalable LegalTech web and mobile applications while taking on increasing technical ownership. 
 <!-- Previously worked as a Full-Stack Software Developer at SA TECH & CONSULTANCY and as a Freelance Developer since 2023, independently delivering 16+ client projects using Laravel and the MERN stack. With over 3+ years of web development experience and 1.5+ years in Android app development, I continue to expand my expertise in modern software engineering. Alongside my professional work, I have served as a Research Assistant, supporting postgraduate research through implementation, experimentation, and analysis for thesis and journal publications. I actively enhance my skills through hands-on product development and continuous learning via IBM and Coursera. -->
 
 EX- SWD at SA Tech and Consultancy | Ex-Intern at Stamasoft Technology | Independent Researcher/ Research Assistant. </h6>
